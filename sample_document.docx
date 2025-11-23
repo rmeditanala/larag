@@ -1,0 +1,41 @@
+This is a placeholder file representing a DOCX document.
+In a real implementation, you would need to use a proper library
+like PHPWord or a word processor to create a genuine .docx file.
+
+This placeholder file indicates that the system supports DOCX uploads
+and will attempt to process them using the document processing pipeline.
+
+Sample content that would be in a real DOCX file:
+
+========================================
+BUSINESS PROPOSAL: DIGITAL TRANSFORMATION INITIATIVE
+========================================
+
+Executive Summary:
+
+This proposal outlines a comprehensive digital transformation strategy designed to modernize our organization's technological infrastructure and business processes. The initiative focuses on four key areas:
+
+1. Cloud Migration Strategy
+2. Customer Relationship Management (CRM) Implementation
+3. Business Intelligence and Analytics Platform
+4. Cybersecurity Enhancement Program
+
+Project Timeline: 18 months
+Estimated Budget: $2.5 million
+Expected ROI: 40% within 3 years
+
+Key Benefits:
+- Improved operational efficiency by 35%
+- Enhanced customer satisfaction scores
+- Reduced IT maintenance costs
+- Better data-driven decision making
+- Increased competitive advantage
+
+Risk Mitigation:
+- Comprehensive data migration protocols
+- Employee training programs
+- Phased implementation approach
+- Regular security audits
+- Change management procedures
+
+========================================
